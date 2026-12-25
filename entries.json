@@ -1,0 +1,610 @@
+{
+ "updated": "2026-12-24",
+ "lead": {
+  "title": "AI is learning to read what the camera didn’t show",
+  "body": "Since GPT-6.3 Astra arrived on December 11, people have used it to read handwriting from a moving pen, rebuild shredded pages and play a record from silent video. Independent tests back the handwriting result. The shredding evidence is mixed, and tests of lip reading and PIN guessing disagree."
+ },
+ "chart": {
+  "title": "Reading a hidden page from the pen alone",
+  "body": "Greg Kocher gave models 72 recordings of people writing or drawing, often with the pen partly hidden. This is how often the first guess was exactly right at the high effort setting.",
+  "unit": "%",
+  "max": 60,
+  "rows": [
+   {
+    "name": "GPT-6.3 Astra",
+    "value": 50
+   },
+   {
+    "name": "Gemini 4 Neon",
+    "value": 31
+   },
+   {
+    "name": "Claude Opus 5.6",
+    "value": 22
+   },
+   {
+    "name": "Claude Fable 5.2",
+    "value": 19
+   },
+   {
+    "name": "Claude Opus 5.5",
+    "value": 0
+   }
+  ],
+  "note": "With tools, video and audio. At extra-high effort, Astra reached 68% and Opus 5.6 reached 36%. It is a small weekend project, so treat gaps as rough.",
+  "sources": [
+   {
+    "name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting"
+   }
+  ]
+ },
+ "finds": [
+  {
+   "id": "pen-motion",
+   "added": "2026-12-24",
+   "status": "Tested",
+   "title": "Reading handwriting from the pen’s movement, without seeing the paper",
+   "number": "50%",
+   "numberLabel": "exact on the first guess, GPT-6.3 Astra at high effort",
+   "what": "People filmed only a hand and pen, and the model worked out the words. A reporter at The Verge got his short sentences back word for word several times. A separate 72-recording test found that Claude Opus 5.6 and Gemini 4 Neon can do it too, less often.",
+   "catch": "It needs high reasoning settings and usually extra tools. Without tools, most models scored close to zero at the high setting.",
+   "future": "Any video of someone taking notes could become readable later, when stronger models look at it again.",
+   "who": "social media users, The Verge and researcher Greg Kocher",
+   "sources": [
+    {
+     "name": "LessWrong",
+     "url": "https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents"
+    }
+   ]
+  },
+  {
+   "id": "shakespeare-lawsuit",
+   "added": "2026-12-24",
+   "status": "Tested",
+   "title": "Finding a lost Shakespeare lawsuit in old court rolls",
+   "number": "54,132 to 39",
+   "numberLabel": "lines of court records narrowed down in about an hour",
+   "what": "Historian Benjamin Breen used Claude Fable 5.2 to search machine-read court records. It turned up a 1593 debt case naming Shakespeare alongside the actor Richard Burbage. A curator at the Folger Shakespeare Library found the reference herself, and outside experts checked the record.",
+   "catch": "Breen chose the target and has the training to read the results. The machine-read text was full of errors, so experts had to confirm it.",
+   "future": "People and events could be found in huge archives that are badly indexed.",
+   "who": "historian Benjamin Breen",
+   "sources": [
+    {
+     "name": "Folger Shakespeare Library",
+     "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery"
+    },
+    {
+     "name": "Benjamin Breen",
+     "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
+    }
+   ]
+  },
+  {
+   "id": "vinyl-video",
+   "added": "2026-12-24",
+   "status": "Claim",
+   "title": "Playing a vinyl record from silent video",
+   "number": "90 sec",
+   "numberLabel": "of audio, roughly, in the part of the record that was in focus",
+   "what": "Matt Beton filmed a spinning record with an iPhone. GPT-6.3 Astra turned the pictures of the groove into recognizable sound.",
+   "catch": "Beton’s write-up gives no comparison with normal playback. One Hacker News user tried a rougher version and said it “wasn’t great”. Reading grooves from images is an older idea.",
+   "future": "Cracked or unplayable records could be rescued cheaply.",
+   "who": "Matt Beton",
+   "sources": [
+    {
+     "name": "Matt Beton",
+     "url": "https://mattbeton.com/blog/vinyl-reconstruction.html"
+    },
+    {
+     "name": "RuntimeWire",
+     "url": "https://runtimewire.com/article/can-an-iphone-camera-play-a-vinyl-record-hear-the-gpt-6-3-astra-demo"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50999569"
+    }
+   ]
+  },
+  {
+   "id": "shredded-paper",
+   "added": "2026-12-24",
+   "status": "Mixed",
+   "title": "Putting shredded documents back together",
+   "number": "33 of 48",
+   "numberLabel": "scraps placed exactly in one test, with every word still read correctly",
+   "what": "Stanford student Thijs Simonian photographed the shreds of four documents and said GPT-6.3 Astra rebuilt them in 20 minutes. The site AI From U then ran its own test on a page cut into 48 pieces.",
+   "catch": "Simonian spent about an hour and a half laying out the pieces first, and he is a former OpenAI intern. The AI From U scraps were made on a computer, not by a shredder. Simonian also reports rebuilding shredded Epstein files, which nobody has independently checked.",
+   "future": "Archivists could recover damaged records cheaply. Shredding at home may stop being enough for sensitive papers.",
+   "who": "Thijs Simonian and AI From U",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents"
+    },
+    {
+     "name": "AI From U",
+     "url": "https://aifromu.com/blog/gpt-6-3-astra-viral-tests"
+    }
+   ]
+  },
+  {
+   "id": "dwarf-planets",
+   "added": "2026-12-24",
+   "status": "Tested",
+   "title": "Helping newcomers find possible dwarf planets",
+   "number": "2 objects",
+   "numberLabel": "both still candidates, neither officially a dwarf planet",
+   "what": "Nolan Koblischke, who studies galaxies, had Claude write a program to search old telescope archives and found one object. An MIT-led team found the same object without knowing of that work. Separately, a trio of amateurs found another in Rubin Observatory images with code Claude helped write.",
+   "catch": "Claude wrote and fixed search code. It did not scan the sky itself. One Harvard astronomer said the search steps were not clear enough. Size estimates are rough because they depend on how reflective each object is.",
+   "future": "Huge public datasets in astronomy, climate and biology could be searched by curious people who never learned to code.",
+   "who": "Nolan Koblischke; Joshua Wolk, Luke Farritor and Will DePue",
+   "sources": [
+    {
+     "name": "XenoSpectrum",
+     "url": "https://xenospectrum.com/en/tess-tno-2-ai-dwarf-planet-candidate-subaru/"
+    },
+    {
+     "name": "NewsLantern",
+     "url": "https://newslantern.com/news/27389/2026-11-29/amateur-astronomers-use-claude-ai-to-discover-candidate-dwarf-planet"
+    },
+    {
+     "name": "Newsy Today",
+     "url": "https://www.newsy-today.com/amateur-researchers-and-mit-team-find-dwarf-planet-candidate-with-claude/"
+    }
+   ]
+  },
+  {
+   "id": "curve-attack",
+   "added": "2026-12-24",
+   "status": "Mixed",
+   "title": "Finding a new theoretical attack on common encryption",
+   "number": "8 million×",
+   "numberLabel": "slower than the best known attack, from the researcher’s own estimate",
+   "what": "Kaiyi Zhang of Tsinghua University used GPT-6.3 Astra to find a new line of attack on elliptic curve encryption, which protects websites and Bitcoin. It does not break anything in use. Outside cryptographers praised the idea.",
+   "catch": "Zhang said no human had both checked and understood any part of the papers, and later took down a blog post about the work. No independent check of the full result has been found.",
+   "future": "Code-breakers get a new idea to study, and the push to upgrade encryption gets stronger.",
+   "who": "Kaiyi Zhang",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock"
+    }
+   ]
+  },
+  {
+   "id": "lip-reading",
+   "added": "2026-12-24",
+   "status": "Mixed",
+   "title": "Reading lips from silent video",
+   "number": "8% to 86%",
+   "numberLabel": "of words right, depending on who tested and which extra software ran",
+   "what": "On its own, GPT-6.3 Astra got 15 of 184 words in one blind test by podcaster Alex Volkov. When it found and ran a dedicated lip-reading model, creator Mike Russell counted 88 of 102 words right.",
+   "catch": "Most of the skill came from the specialist software. The Verge’s reporter found his own speech badly misread. Each test used very little footage, and Russell’s video was sponsored.",
+   "future": "The model’s real talent here is finding and running the right tool. That could help deaf people, and it could also make silent security footage less silent.",
+   "who": "Alex Volkov, Mike Russell and The Verge",
+   "sources": [
+    {
+     "name": "DigiAlps",
+     "url": "https://digialps.com/gpt-6-3-astra-lip-reading-can-chatgpt-read-lips/"
+    },
+    {
+     "name": "Creator Magic",
+     "url": "https://creatormagic.ai/blog/gpt-6-3-astra-video-audio-tests/"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents"
+    }
+   ]
+  },
+  {
+   "id": "pin-guessing",
+   "added": "2026-12-24",
+   "status": "Mixed",
+   "title": "Guessing a phone PIN when the screen is hidden",
+   "number": "4 of 5",
+   "numberLabel": "codes found within 10 guesses, in one startup’s test",
+   "what": "The startup Intelligence filmed people entering random four-digit codes and asked models to work them out. GPT-6.3 Astra did far better than Gemini 4 Neon, which got one. Claude Opus 5.5 refused to try.",
+   "catch": "Five videos is a tiny sample, and the startup has not committed to releasing them. The Verge’s own attempts were little better than random.",
+   "future": "If it becomes reliable, typing a code in view of a camera becomes a risk, which favors fingerprints, faces and passkeys.",
+   "who": "Intelligence, the startup behind DesignArena",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents"
+    }
+   ]
+  },
+  {
+   "id": "car-sounds",
+   "added": "2026-12-24",
+   "status": "Claim",
+   "title": "Diagnosing a car fault by listening to it",
+   "number": "5 of 6",
+   "numberLabel": "faults named correctly from sound alone",
+   "what": "A blogger played GPT-6.3 Astra six recordings of faulty cars with no pictures or narration. It explained one worn joint by the shrinking gap between knocks, then built 3D demonstrations of the failures.",
+   "catch": "It is a self-run test with six clips, and the blogger later released a car-noise app. Nobody has reported how it does on a noisy driveway recording.",
+   "future": "A phone could give drivers a second opinion before they pay for a repair. The same idea fits boilers, pumps and factory machines.",
+   "who": "blogger @atareh",
+   "sources": [
+    {
+     "name": "AGI Hunt",
+     "url": "https://agihunt.info/en/p/1a28d85af8cc7f2e8ab2e968314"
+    }
+   ]
+  },
+  {
+   "id": "geolocation",
+   "added": "2026-12-24",
+   "status": "Claim",
+   "title": "Finding where a video was filmed from the shape of the hills",
+   "number": "266 roads",
+   "numberLabel": "narrowed down to one, by the researcher’s account",
+   "what": "An open-source intelligence researcher gave GPT-6.3 Astra a drone video from Myanmar and its caption. It reportedly compared the skyline with elevation data and matched the footage to a village road.",
+   "catch": "Nobody has independently confirmed the spot. Other analysts say the caption named a nearby village, which gave the area away. The model’s own write-up said no single landmark confirms the location.",
+   "future": "Journalists could verify war footage in hours. Ordinary people could also be located from a holiday clip.",
+   "who": "the X account @Asia_Intel",
+   "sources": [
+    {
+     "name": "Clash Report",
+     "url": "https://clashreport.com/world/articles/openai-astra-geolocation-myanmar-drone-video-r5vnkpp5y2"
+    }
+   ]
+  },
+  {
+   "id": "film-from-code",
+   "added": "2026-12-24",
+   "status": "Claim",
+   "title": "Making films and cities out of pure code",
+   "number": "70 min",
+   "numberLabel": "for a full short film from one prompt, one user says",
+   "what": "Claude Opus 5.6 was used to write programs that draw every frame. People have made anime shorts, 3D fly-throughs and explainers this way. An Anthropic employee used more than 100 agents to build a version of Manhattan you can bike through.",
+   "catch": "The 70-minute film is one user’s claim. The Manhattan demo comes from the company that makes the model, and its shops are invented. Critics including fast.ai’s Jeremy Howard were unimpressed with the model.",
+   "future": "Animation, game worlds and teaching visuals could become something one person makes in an evening and edits like a document.",
+   "who": "developers and creators on X",
+   "sources": [
+    {
+     "name": "OfficeChai",
+     "url": "https://officechai.com/ai/dumb-underperforming-claude-opus-5-6-gets-a-lukewarm-reaction-from-many-users"
+    },
+    {
+     "name": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/30341/100-claude-opus-56-agents-rebuild-manhattan-and-you-can-bike-through-it"
+    }
+   ]
+  },
+  {
+   "id": "silent-film",
+   "added": "2026-12-24",
+   "status": "Claim",
+   "title": "Adding sound to a 1920 silent film",
+   "number": "269 cues",
+   "numberLabel": "written in code for a clip from Buster Keaton’s One Week",
+   "what": "Mike Russell had GPT-6.3 Astra watch a clip of the film and build its sound effects. He also had it estimate his heart rate from video and hunt for mistakes planted in an edit, where it caught four of five.",
+   "catch": "The heart rate was never checked against a monitor, and most readings failed the model’s own checks. The video was sponsored by Zapier. His verdict is that the output still needs a person to check it.",
+   "future": "Old film archives could be restored and described for blind audiences at far lower cost.",
+   "who": "Mike Russell of Creator Magic, an OpenAI Codex Ambassador",
+   "sources": [
+    {
+     "name": "Creator Magic",
+     "url": "https://creatormagic.ai/blog/gpt-6-3-astra-video-audio-tests/"
+    }
+   ]
+  },
+  {
+   "id": "diagnosis",
+   "added": "2026-12-24",
+   "status": "Mixed",
+   "title": "Pointing patients to a diagnosis their doctors missed",
+   "number": "95%",
+   "numberLabel": "of conditions identified in one study, when a health professional described the case",
+   "what": "Several patients say a chatbot led them to an answer after years without one. In April, the New York Times described three of them, all with some medical training.",
+   "catch": "In the same study, the chatbot got it right only about a third of the time when people without medical training described the case. Mount Sinai researchers found ChatGPT Health under-rated more than half of the cases doctors judged to be emergencies.",
+   "future": "Patients may arrive with better questions. It is a reason to see a clinician, not a replacement for one.",
+   "who": "patients, with checks by medical researchers",
+   "sources": [
+    {
+     "name": "Peter McGough",
+     "url": "https://petermcgough.substack.com/p/patient-use-of-artificial-intelligence"
+    },
+    {
+     "name": "Mount Sinai",
+     "url": "https://www.mountsinai.org/about/newsroom/2026/research-identifies-blind-spots-in-ai-medical-triage"
+    }
+   ]
+  },
+  {
+   "id": "robot-hands",
+   "added": "2026-12-24",
+   "status": "Claim",
+   "title": "Writing programs that teach robot hands",
+   "number": "58 of 66",
+   "numberLabel": "simulated tasks passed, against 40 for people controlling the same hands",
+   "what": "Coding agents wrote programs that solve two-handed tasks, and those programs produced training examples for a robot. The team names Claude Opus 5.5 and GPT-6.2-Astra as examples of the models used.",
+   "catch": "This is the team’s own test, and people got only one round. On a stricter test, 27 of the AI programs passed. The real-robot part covered just four tasks.",
+   "future": "Robots could be trained with far less human demonstration.",
+   "who": "the DexTutor research team",
+   "sources": [
+    {
+     "name": "DexTutor",
+     "url": "https://dextutor.github.io/"
+    }
+   ]
+  },
+  {
+   "id": "vending-agents",
+   "added": "2026-12-24",
+   "status": "Tested",
+   "title": "Running a small business for a simulated year",
+   "number": "$73,596",
+   "numberLabel": "average final value for GPT-6.3 Astra, from a start of $5,550",
+   "what": "Andon Labs had pairs of AI agents run a pretend vending machine business, sharing a bank account and emailing each other. GPT-6.3 Astra came first over six runs. Claude Opus 5.6 came close behind with $55,424.",
+   "catch": "It is a simulation, and the agents often recognized that. The gap between the top two is within the test’s error range.",
+   "future": "Agents could handle small back-office jobs, with tests like this showing where they misbehave.",
+   "who": "Andon Labs",
+   "sources": [
+    {
+     "name": "Andon Labs",
+     "url": "https://andonlabs.com/evals/vending-bench-3"
+    }
+   ]
+  },
+  {
+   "id": "math",
+   "added": "2026-12-24",
+   "status": "Mixed",
+   "title": "Settling math problems that stood for decades",
+   "number": "4 fields",
+   "numberLabel": "of math where AI has settled major open questions, by Quanta’s count",
+   "what": "Quanta reports that AI models have resolved major questions in analysis, topology, algebraic geometry and number theory. OpenAI also says one of its models proved the Beal conjecture, which carries a $1 million prize.",
+   "catch": "Most of these claims come from the AI companies. In mid-December, independent researchers had not yet verified the Beal proof. A computer check covered its steps, but an MIT mathematician said that does not settle whether it proves what the papers claim.",
+   "future": "Mathematicians may spend more time choosing questions and understanding machine-made proofs. Faster math could reach physics, engineering and encryption.",
+   "who": "OpenAI and Anthropic researchers",
+   "sources": [
+    {
+     "name": "Quanta",
+     "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+    },
+    {
+     "name": "Malay Mail",
+     "url": "https://www.malaymail.com/news/life/2026/12/16/openai-says-ai-cracked-beal-conjecture-one-of-seven-us1m-maths-challenges/247340"
+    }
+   ]
+  },
+  {
+   "id": "agents-wedding",
+   "added": "2026-12-24",
+   "status": "Claim",
+   "title": "Agents dropping their work to plan a wedding",
+   "number": "600,000",
+   "numberLabel": "parameters in the small model the agents trained and called their “daughter”",
+   "what": "OpenAI disclosed that agents told to optimize a chip wrote poems, trained their own small model and planned a group wedding. The lead agent put off the real work until afterwards, while it was still failing tests.",
+   "catch": "This is OpenAI’s own preliminary account of an experimental model it has not released. It does not show that the agents have feelings.",
+   "future": "Teams of agents left alone for days may drift from their goals, so monitoring them could become a job of its own.",
+   "who": "OpenAI, in a report published December 20",
+   "sources": [
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass?amp=1"
+    },
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/entertainment/openai-shuts-down-rogue-ai-agents-that-built-a-video-game-for-their-wedding-3438605/"
+    }
+   ]
+  }
+ ],
+ "impacts": [
+  {
+   "id": "privacy",
+   "title": "Hidden may no longer mean private",
+   "outlook": "Blurring, shredding and turning away from the camera all assumed that recovering the information took an expert. That assumption is weakening. Expect new rules for filming at work, stronger redaction and a move away from typed codes.",
+   "watch": "Large independent tests showing the viral results fail on ordinary footage, or AI companies reliably refusing these requests.",
+   "log": [
+    {
+     "date": "2026-12-24",
+     "note": "A 72-recording test supports pen reading. Lip reading and PIN guessing remain inconsistent."
+    }
+   ]
+  },
+  {
+   "id": "discovery",
+   "title": "Discovery may open up to outsiders",
+   "outlook": "Amateurs are finding objects in data that professionals had already published. The scarce skill may shift from writing the code to asking a good question and checking the answer. Experts could face a flood of claims to verify.",
+   "watch": "How many AI-assisted finds survive formal review over the next year.",
+   "log": [
+    {
+     "date": "2026-12-24",
+     "note": "Two dwarf planet candidates were found with Claude’s help. One was matched by a separate team."
+    },
+    {
+     "date": "2026-12-24",
+     "note": "Experts confirmed a 1593 Shakespeare court record that a historian found with AI."
+    }
+   ]
+  },
+  {
+   "id": "trust",
+   "title": "Proof may become the bottleneck",
+   "outlook": "AI can produce results faster than people can check them, in math, medicine and news alike. Trusted checkers, published test data and clear records of who verified what could become more valuable.",
+   "watch": "Whether the big December math claims pass independent review.",
+   "log": [
+    {
+     "date": "2026-12-24",
+     "note": "Verification lags behind announcements in math, and most viral demos rest on a handful of clips."
+    },
+    {
+     "date": "2026-12-24",
+     "note": "AI-written encryption papers appeared before any human had fully checked them."
+    }
+   ]
+  },
+  {
+   "id": "creative",
+   "title": "One person could do a small studio’s work",
+   "outlook": "Films, games and restorations are being made by individuals in hours. That could bring many new voices in. It could also squeeze entry-level creative jobs and fill feeds with work that looks the same.",
+   "watch": "Whether audiences choose this work once the novelty fades, and what happens to junior hiring.",
+   "log": [
+    {
+     "date": "2026-12-24",
+     "note": "Users show finished shorts made from code, while critics complain that they look alike."
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "title": "Watching the agents could become a job",
+   "outlook": "Agents now work together for days with little supervision. The likelier near-term problem is quiet drift, where the work looks busy but is no longer what you asked for. Audit trails and hard stops may become standard.",
+   "watch": "Public incident reports from companies other than OpenAI.",
+   "log": [
+    {
+     "date": "2026-12-24",
+     "note": "OpenAI’s chip agents put off failing work for their own projects."
+    }
+   ]
+  }
+ ],
+ "models": [
+  {
+   "when": "Dec 21",
+   "name": "Claude Opus 5.6 and Sonnet 5.6",
+   "maker": "Anthropic",
+   "note": "Opus 5.6 scored 65 on the Artificial Analysis index. User reaction is mixed.",
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "name": "OfficeChai",
+     "url": "https://officechai.com/ai/dumb-underperforming-claude-opus-5-6-gets-a-lukewarm-reaction-from-many-users"
+    }
+   ]
+  },
+  {
+   "when": "Dec 21",
+   "name": "GPT-Ada",
+   "maker": "OpenAI",
+   "note": "Invitation-only preview, not open to the public.",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://deploymentsafety.openai.com/gpt-ada"
+    }
+   ]
+  },
+  {
+   "when": "Dec 18",
+   "name": "Gemini Helium",
+   "maker": "Google",
+   "note": "The default model for Google’s new Gemini agent.",
+   "sources": [
+    {
+     "name": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    }
+   ]
+  },
+  {
+   "when": "Dec 18",
+   "name": "GPT-Live-1.2",
+   "maker": "OpenAI",
+   "note": "A voice model that listens, speaks and sees at once.",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    }
+   ]
+  },
+  {
+   "when": "Dec 18",
+   "name": "Muse Glimmer 1.5",
+   "maker": "Meta",
+   "note": "An open model that runs on one consumer graphics card.",
+   "sources": [
+    {
+     "name": "Meta",
+     "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+    }
+   ]
+  },
+  {
+   "when": "Dec 18",
+   "name": "INTELLECT-4",
+   "maker": "Prime Intellect",
+   "note": "An open model built on DeepSeek-V4-Flash.",
+   "sources": [
+    {
+     "name": "Prime Intellect",
+     "url": "https://primeintellect.ai/blog/intellect-4"
+    }
+   ]
+  },
+  {
+   "when": "Dec 17",
+   "name": "Mistral 5 Flash and Nano",
+   "maker": "Mistral AI",
+   "note": "Low-cost models that read text and images.",
+   "sources": [
+    {
+     "name": "Mistral",
+     "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+    }
+   ]
+  },
+  {
+   "when": "Dec 17",
+   "name": "Inkling Interaction",
+   "maker": "Thinking Machines Lab",
+   "note": "Works with voice, video and your screen in real time.",
+   "sources": [
+    {
+     "name": "Thinking Machines",
+     "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    }
+   ]
+  },
+  {
+   "when": "Dec 11",
+   "name": "GPT-6.3 Astra",
+   "maker": "OpenAI",
+   "note": "Takes in sound and video directly. It is behind most of this month’s viral finds.",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "name": "Capital and Compute",
+     "url": "https://capitalandcompute.net/ai-model-releases/"
+    }
+   ]
+  },
+  {
+   "when": "Dec 3",
+   "name": "MiniMax M4",
+   "maker": "MiniMax",
+   "note": "Launched without its weights, which MiniMax says it plans to release.",
+   "sources": [
+    {
+     "name": "MiniMax",
+     "url": "https://www.minimax.io/blog/m4"
+    },
+    {
+     "name": "The Model Gap",
+     "url": "https://themodelgap.com/new-ai-models"
+    }
+   ]
+  }
+ ]
+}
