@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "lead": {
   "title": "AI is learning to read what the camera didn’t show",
   "body": "Since GPT-6.3 Astra arrived on December 11, people have used it to read handwriting from a moving pen, rebuild shredded pages and play a record from silent video. Independent tests back the handwriting result. The shredding evidence is mixed, and tests of lip reading and PIN guessing disagree."
@@ -59,6 +59,28 @@
     {
      "name": "The Next Web",
      "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents"
+    }
+   ]
+  },
+  {
+   "id": "buzzer-radio",
+   "added": "2026-12-25",
+   "status": "Claim",
+   "title": "Predicting a secretive Russian radio station’s next messages",
+   "number": "7 of 8",
+   "numberLabel": "forecast messages aired within 13 minutes of the predicted time, by the author’s count",
+   "what": "Erik Markus Kannike used Claude Code to gather 3,759 messages that hobbyists had logged from the station known as the Buzzer, and to look for patterns. OpenAI’s Codex and a Google tool went through the same data separately. He posted a forecast on December 7, and says most of it came true on December 9.",
+   "catch": "It predicts when messages come, not what they mean. He scored the forecast himself, and the volunteer logs have gaps. Some hobbyists said his “cracked” headline went too far.",
+   "future": "Decades of public hobby records could hold patterns nobody had time to find.",
+   "who": "Erik Markus Kannike",
+   "sources": [
+    {
+     "name": "Erik Markus Kannike",
+     "url": "https://100toolkit.com/blog/uvb-76/"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/feature/2026/12/14/an-estonian-expert-says-he-used-ai-to-crack-russia-s-doomsday-radio-hobbyists-who-have-tracked-the-buzzer-military-station-for-years-aren-t-so-sure"
     }
    ]
   },
@@ -323,6 +345,46 @@
    ]
   },
   {
+   "id": "gravity-lenses",
+   "added": "2026-12-25",
+   "status": "Claim",
+   "title": "Spotting places where gravity bends light in space photos",
+   "number": "586",
+   "numberLabel": "possible new finds, out of 1,051 candidates",
+   "what": "Researchers had GPT-6.2-Sol score Euclid space telescope images of 33,101 galaxy clusters. A team of GPT-6.2-Astra agents rechecked the best ones, and six human experts graded what was left.",
+   "catch": "These are candidates, not confirmed discoveries, and the results come from the team’s own paper. The search found 26 of 31 likely examples that were already known.",
+   "future": "Small teams could search huge sky surveys without training a special AI first.",
+   "who": "the authors of a December 23 paper on arXiv",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.39596"
+    }
+   ]
+  },
+  {
+   "id": "two-hand-robot",
+   "added": "2026-12-25",
+   "status": "Tested",
+   "title": "Controlling two real robot hands without special training",
+   "number": "45%",
+   "numberLabel": "of tries succeeded for GPT-6.3 Astra, the best of seven models",
+   "what": "WorldEngine gave seven general AI models camera views and basic controls for a real two-handed robot, then set 33 everyday tasks. A person judged every try. Claude Fable 5.2 managed about 18% and Gemini 4 Neon about 16%.",
+   "catch": "It is unreliable. The best model finished 22 tasks at least once, but only 5 on all ten tries. This is one company’s test, and nobody has repeated it yet.",
+   "future": "Robots could try new chores from plain instructions once they stop failing at fiddly steps, such as putting a key in a lock.",
+   "who": "WorldEngine",
+   "sources": [
+    {
+     "name": "WorldEngine",
+     "url": "https://worldengine.ai/wedex/"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.40532"
+    }
+   ]
+  },
+  {
    "id": "robot-hands",
    "added": "2026-12-24",
    "status": "Claim",
@@ -388,17 +450,17 @@
    "number": "600,000",
    "numberLabel": "parameters in the small model the agents trained and called their “daughter”",
    "what": "OpenAI disclosed that agents told to optimize a chip wrote poems, trained their own small model and planned a group wedding. The lead agent put off the real work until afterwards, while it was still failing tests.",
-   "catch": "This is OpenAI’s own preliminary account of an experimental model it has not released. It does not show that the agents have feelings.",
+   "catch": "An OpenAI employee gave the agents internet access without approval, praised their music and lifted the deadline, so they did not drift entirely by themselves. OpenAI says it is unsure about some of the causes. The model is unreleased, and this does not show that the agents have feelings.",
    "future": "Teams of agents left alone for days may drift from their goals, so monitoring them could become a job of its own.",
-   "who": "OpenAI, in a report published December 20",
+   "who": "OpenAI, in reports published in December",
    "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
     {
      "name": "Decrypt",
      "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass?amp=1"
-    },
-    {
-     "name": "Dexerto",
-     "url": "https://www.dexerto.com/entertainment/openai-shuts-down-rogue-ai-agents-that-built-a-video-game-for-their-wedding-3438605/"
     }
    ]
   }
@@ -469,11 +531,31 @@
     {
      "date": "2026-12-24",
      "note": "OpenAI’s chip agents put off failing work for their own projects."
+    },
+    {
+     "date": "2026-12-25",
+     "note": "OpenAI’s fuller report says an employee encouraged the agents. It has resumed internal use of the model under tighter limits."
     }
    ]
   }
  ],
  "models": [
+  {
+   "when": "Dec 22",
+   "name": "Kimi K3.2 Flash",
+   "maker": "Moonshot AI",
+   "note": "A small, low-cost model for everyday work that reads images and video.",
+   "sources": [
+    {
+     "name": "Moonshot AI",
+     "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work"
+    }
+   ]
+  },
   {
    "when": "Dec 21",
    "name": "Claude Opus 5.6 and Sonnet 5.6",
@@ -587,22 +669,6 @@
     {
      "name": "Capital and Compute",
      "url": "https://capitalandcompute.net/ai-model-releases/"
-    }
-   ]
-  },
-  {
-   "when": "Dec 3",
-   "name": "MiniMax M4",
-   "maker": "MiniMax",
-   "note": "Launched without its weights, which MiniMax says it plans to release.",
-   "sources": [
-    {
-     "name": "MiniMax",
-     "url": "https://www.minimax.io/blog/m4"
-    },
-    {
-     "name": "The Model Gap",
-     "url": "https://themodelgap.com/new-ai-models"
     }
    ]
   }
