@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "lead": {
   "title": "AI is learning to read what the camera didn’t show",
   "body": "Since GPT-6.3 Astra arrived on December 11, people have used it to read handwriting from a moving pen, rebuild shredded pages and play a record from silent video. Independent tests back the handwriting result. The shredding evidence is mixed, and tests of lip reading and PIN guessing disagree."
@@ -129,6 +129,32 @@
     {
      "name": "Hacker News",
      "url": "https://news.ycombinator.com/item?id=50999569"
+    }
+   ]
+  },
+  {
+   "id": "pixelated-text",
+   "added": "2026-12-26",
+   "status": "Mixed",
+   "title": "Reading text that was hidden by pixelating it",
+   "number": "20×20",
+   "numberLabel": "pixel blocks, the size above which one user’s attempts failed",
+   "what": "Users say GPT-6.3 Astra can work out text blurred in screenshots. The site Max Intel tested it on a made-up number hidden behind small blocks, and it got every digit right in under two minutes.",
+   "catch": "These are tiny tests. Max Intel promotes its own rival tool. In another user’s test, the model warned that different letters can leave identical blurry blocks and that its answer was “not fact”.",
+   "future": "Pixelating may stop being a safe way to hide text. Solid black boxes are safer.",
+   "who": "AnhPhu Nguyen, Max Intel and others",
+   "sources": [
+    {
+     "name": "Max Intel",
+     "url": "https://maxintel.org/astra-viral-osint-demos-tested-2026.html"
+    },
+    {
+     "name": "Geeky Gadgets",
+     "url": "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-viral-claims/"
+    },
+    {
+     "name": "Particle",
+     "url": "https://particle.news/story/blogger-reports-gpt63-astra-can-decode-pixelated-text"
     }
    ]
   },
@@ -288,9 +314,9 @@
    "status": "Claim",
    "title": "Making films and cities out of pure code",
    "number": "70 min",
-   "numberLabel": "for a full short film from one prompt, one user says",
+   "numberLabel": "for the AI to make a film from one prompt, one user says",
    "what": "Claude Opus 5.6 was used to write programs that draw every frame. People have made anime shorts, 3D fly-throughs and explainers this way. An Anthropic employee used more than 100 agents to build a version of Manhattan you can bike through.",
-   "catch": "The 70-minute film is one user’s claim. The Manhattan demo comes from the company that makes the model, and its shops are invented. Critics including fast.ai’s Jeremy Howard were unimpressed with the model.",
+   "catch": "The one-prompt film is one user’s claim. The Manhattan demo comes from the company that makes the model, and its shops are invented. Critics including fast.ai’s Jeremy Howard were unimpressed with the model.",
    "future": "Animation, game worlds and teaching visuals could become something one person makes in an evening and edits like a document.",
    "who": "developers and creators on X",
    "sources": [
@@ -330,7 +356,7 @@
    "number": "95%",
    "numberLabel": "of conditions identified in one study, when a health professional described the case",
    "what": "Several patients say a chatbot led them to an answer after years without one. In April, the New York Times described three of them, all with some medical training.",
-   "catch": "In the same study, the chatbot got it right only about a third of the time when people without medical training described the case. Mount Sinai researchers found ChatGPT Health under-rated more than half of the cases doctors judged to be emergencies.",
+   "catch": "In the same study, the chatbot got it right only about a third of the time when people without medical training described the case. A new study in Science found 96% of chatbots’ first answers were safe, but only 17% of conversations stayed safe once simulated patients kept pushing back. Mount Sinai researchers found ChatGPT Health under-rated more than half of emergencies.",
    "future": "Patients may arrive with better questions. It is a reason to see a clinician, not a replacement for one.",
    "who": "patients, with checks by medical researchers",
    "sources": [
@@ -341,6 +367,10 @@
     {
      "name": "Mount Sinai",
      "url": "https://www.mountsinai.org/about/newsroom/2026/research-identifies-blind-spots-in-ai-medical-triage"
+    },
+    {
+     "name": "EurekAlert, on the Science study",
+     "url": "https://www.eurekalert.org/news-releases/1156917"
     }
    ]
   },
@@ -425,13 +455,21 @@
    "added": "2026-12-24",
    "status": "Mixed",
    "title": "Settling math problems that stood for decades",
-   "number": "4 fields",
-   "numberLabel": "of math where AI has settled major open questions, by Quanta’s count",
-   "what": "Quanta reports that AI models have resolved major questions in analysis, topology, algebraic geometry and number theory. OpenAI also says one of its models proved the Beal conjecture, which carries a $1 million prize.",
-   "catch": "Most of these claims come from the AI companies. In mid-December, independent researchers had not yet verified the Beal proof. A computer check covered its steps, but an MIT mathematician said that does not settle whether it proves what the papers claim.",
+   "number": "25 of 68",
+   "numberLabel": "open Erdős problems solved by GPT-Ada in tests by Epoch AI",
+   "what": "Epoch AI tested models on 68 math problems nobody had solved as of August. OpenAI’s GPT-Ada solved 25, with each proof checked by computer. Quanta reports AI has also settled major questions in four fields of math. OpenAI says one of its models proved the Beal conjecture, which carries a $1 million prize.",
+   "catch": "GPT-Ada is not open to the public. In mid-December, independent researchers had not yet verified the Beal proof. A computer check covered its steps, but an MIT mathematician said that does not settle whether it proves what the papers claim.",
    "future": "Mathematicians may spend more time choosing questions and understanding machine-made proofs. Faster math could reach physics, engineering and encryption.",
-   "who": "OpenAI and Anthropic researchers",
+   "who": "Epoch AI, OpenAI and other AI researchers",
    "sources": [
+    {
+     "name": "Epoch AI",
+     "url": "https://epoch.ai/models/gpt-ada"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/gpt-ada-solves-25-erdos-problems/"
+    },
     {
      "name": "Quanta",
      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
@@ -540,6 +578,22 @@
   }
  ],
  "models": [
+  {
+   "when": "Dec 23",
+   "name": "Hy4.1 flash",
+   "maker": "Tencent",
+   "note": "An open model that anyone can download. It reads text and images.",
+   "sources": [
+    {
+     "name": "Tencent",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+     "name": "RuntimeWire",
+     "url": "https://runtimewire.com/article/tencent-releases-hy4-1-flash-weights-for-self-hosting-outside-workbuddy"
+    }
+   ]
+  },
   {
    "when": "Dec 22",
    "name": "Kimi K3.2 Flash",

@@ -66,12 +66,42 @@
  },
  {
   "date": "2026-12-25",
-  "item": "GPT-Ada solving 25 Erdős problems",
-  "why": "Could not confirm on Epoch AI's own page, worth another look"
- },
- {
-  "date": "2026-12-25",
   "item": "GPT-6.3 Astra on hidden side signals, arXiv 2612.39025",
   "why": "Spying risk, authors' own benchmark"
+ },
+ {
+  "date": "2026-12-26",
+  "item": "Encryption based on an NP-complete problem, arXiv 2612.40922",
+  "why": "Authors call it a preliminary draft, worth another look"
+ },
+ {
+  "date": "2026-12-26",
+  "item": "Running lab instrument software by screen, arXiv 2612.40874",
+  "why": "Basic tasks, written and judged by AI"
+ },
+ {
+  "date": "2026-12-26",
+  "item": "STARS* motherboard robot, arXiv 2612.40330",
+  "why": "Only reaches the start position"
+ },
+ {
+  "date": "2026-12-26",
+  "item": "Apollo 11 film by 14,271 agents",
+  "why": "One aggregator, model not confirmed"
+ },
+ {
+  "date": "2026-12-26",
+  "item": "DeepRSI benchmark",
+  "why": "Undated, one run per task"
+ },
+ {
+  "date": "2026-12-26",
+  "item": "Babylonian astronomical diaries",
+  "why": "Published in October"
+ },
+ {
+  "date": "2026-12-26",
+  "item": "Opus removing protein data",
+  "why": "One post with no logs"
  }
 ]
