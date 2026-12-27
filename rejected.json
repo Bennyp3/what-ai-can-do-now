@@ -102,6 +102,31 @@
  {
   "date": "2026-12-26",
   "item": "Opus removing protein data",
-  "why": "One post with no logs"
+  "why": "A failure, not an ability. Covered in the outlook log on December 27"
+ },
+ {
+  "date": "2026-12-27",
+  "item": "ProgramBench Pro app rebuilding",
+  "why": "Paper from December 21, a benchmark"
+ },
+ {
+  "date": "2026-12-27",
+  "item": "Graph theory proofs by GPT-6.3 Astra, arXiv 2612.40211",
+  "why": "Partial results, no outside check found"
+ },
+ {
+  "date": "2026-12-27",
+  "item": "1808 sketchbook artist identified",
+  "why": "Published in November, no outside check found"
+ },
+ {
+  "date": "2026-12-27",
+  "item": "Jigsaw puzzles solved from photos",
+  "why": "No counts, and one was solved from hidden image data"
+ },
+ {
+  "date": "2026-12-27",
+  "item": "Anthropic Model 7 reports",
+  "why": "Unreleased model, source mostly paywalled"
  }
 ]

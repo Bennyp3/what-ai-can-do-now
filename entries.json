@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "lead": {
   "title": "AI is learning to read what the camera didn’t show",
   "body": "Since GPT-6.3 Astra arrived on December 11, people have used it to read handwriting from a moving pen, rebuild shredded pages and play a record from silent video. Independent tests back the handwriting result. The shredding evidence is mixed, and tests of lip reading and PIN guessing disagree."
@@ -47,7 +47,7 @@
    "title": "Reading handwriting from the pen’s movement, without seeing the paper",
    "number": "50%",
    "numberLabel": "exact on the first guess, GPT-6.3 Astra at high effort",
-   "what": "People filmed only a hand and pen, and the model worked out the words. A reporter at The Verge got his short sentences back word for word several times. A separate 72-recording test found that Claude Opus 5.6 and Gemini 4 Neon can do it too, less often.",
+   "what": "People filmed only a hand and pen, and the model worked out the words. A reporter at The Verge got his short sentences back word for word several times. A separate 72-recording test found that Claude Opus 5.6 and Gemini 4 Neon can do it too, less often. The German outlet heise also had GPT-6.3 Astra read six texts this way, and it got all six.",
    "catch": "It needs high reasoning settings and usually extra tools. Without tools, most models scored close to zero at the high setting.",
    "future": "Any video of someone taking notes could become readable later, when stronger models look at it again.",
    "who": "social media users, The Verge and researcher Greg Kocher",
@@ -59,6 +59,10 @@
     {
      "name": "The Next Web",
      "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents"
+    },
+    {
+     "name": "The Next Web, on heise’s tests",
+     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera"
     }
    ]
   },
@@ -103,6 +107,24 @@
     {
      "name": "Benjamin Breen",
      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
+    }
+   ]
+  },
+  {
+   "id": "apollo-photo",
+   "added": "2026-12-27",
+   "status": "Mixed",
+   "title": "Spotting a likely nuclear test in a 1968 moon mission photo",
+   "number": "58 years",
+   "numberLabel": "that the dot went publicly unnoticed, says the researcher who posted it",
+   "what": "Nitarshan Rajkumar asked Claude Opus 5.6 for photos of nuclear tests taken from space. It pointed to a small bright dot over western China in an Apollo 8 photo, taken the day China tested a hydrogen bomb. Two outside weapons experts say the timing fits, and one says Apollo 8 “almost certainly” caught the flash.",
+   "catch": "Rajkumar works for Anthropic, which makes Claude. NASA has no record of the exact moment of the photo, and one set of its figures puts it about 17 minutes after the blast. Clouds hid the exact spot.",
+   "future": "Old public photo archives could be searched for events nobody noticed.",
+   "who": "Nitarshan Rajkumar of Anthropic",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
     }
    ]
   },
@@ -166,7 +188,7 @@
    "number": "33 of 48",
    "numberLabel": "scraps placed exactly in one test, with every word still read correctly",
    "what": "Stanford student Thijs Simonian photographed the shreds of four documents and said GPT-6.3 Astra rebuilt them in 20 minutes. The site AI From U then ran its own test on a page cut into 48 pieces.",
-   "catch": "Simonian spent about an hour and a half laying out the pieces first, and he is a former OpenAI intern. The AI From U scraps were made on a computer, not by a shredder. Simonian also reports rebuilding shredded Epstein files, which nobody has independently checked.",
+   "catch": "Simonian spent about an hour and a half laying out the pieces first, and he is a former OpenAI intern. The AI From U scraps were made on a computer, not by a shredder. Simonian also says he placed 9,741 pieces of shredded Epstein files, but 4,276 of those are provisional and nobody has independently checked the result.",
    "future": "Archivists could recover damaged records cheaply. Shredding at home may stop being enough for sensitive papers.",
    "who": "Thijs Simonian and AI From U",
    "sources": [
@@ -177,6 +199,10 @@
     {
      "name": "AI From U",
      "url": "https://aifromu.com/blog/gpt-6-3-astra-viral-tests"
+    },
+    {
+     "name": "Thijs Simonian",
+     "url": "https://thijs.net/posts/epstein-files-unshredded"
     }
    ]
   },
@@ -262,13 +288,17 @@
    "number": "4 of 5",
    "numberLabel": "codes found within 10 guesses, in one startup’s test",
    "what": "The startup Intelligence filmed people entering random four-digit codes and asked models to work them out. GPT-6.3 Astra did far better than Gemini 4 Neon, which got one. Claude Opus 5.5 refused to try.",
-   "catch": "Five videos is a tiny sample, and the startup has not committed to releasing them. The Verge’s own attempts were little better than random.",
+   "catch": "Five videos is a tiny sample, and the startup has not committed to releasing them. The Verge’s own attempts were little better than random. When heise tried it later, ChatGPT refused to guess PINs.",
    "future": "If it becomes reliable, typing a code in view of a camera becomes a risk, which favors fingerprints, faces and passkeys.",
    "who": "Intelligence, the startup behind DesignArena",
    "sources": [
     {
      "name": "The Next Web",
      "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents"
+    },
+    {
+     "name": "The Next Web, on heise’s tests",
+     "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera"
     }
    ]
   },
@@ -457,8 +487,8 @@
    "title": "Settling math problems that stood for decades",
    "number": "25 of 68",
    "numberLabel": "open Erdős problems solved by GPT-Ada in tests by Epoch AI",
-   "what": "Epoch AI tested models on 68 math problems nobody had solved as of August. OpenAI’s GPT-Ada solved 25, with each proof checked by computer. Quanta reports AI has also settled major questions in four fields of math. OpenAI says one of its models proved the Beal conjecture, which carries a $1 million prize.",
-   "catch": "GPT-Ada is not open to the public. In mid-December, independent researchers had not yet verified the Beal proof. A computer check covered its steps, but an MIT mathematician said that does not settle whether it proves what the papers claim.",
+   "what": "Epoch AI tested models on 68 math problems nobody had solved as of August. OpenAI’s GPT-Ada solved 25, with each proof checked by computer. Quanta reports AI has also settled major questions in four fields of math. OpenAI says its models proved the Beal conjecture and, on December 25, the full Birch and Swinnerton-Dyer conjecture.",
+   "catch": "GPT-Ada is not open to the public. OpenAI’s big proofs have not been peer reviewed, and no independent check of the December 25 papers has been reported. Computer checks of earlier proofs passed, but an MIT mathematician said that does not settle whether they prove what the papers claim.",
    "future": "Mathematicians may spend more time choosing questions and understanding machine-made proofs. Faster math could reach physics, engineering and encryption.",
    "who": "Epoch AI, OpenAI and other AI researchers",
    "sources": [
@@ -477,6 +507,10 @@
     {
      "name": "Malay Mail",
      "url": "https://www.malaymail.com/news/life/2026/12/16/openai-says-ai-cracked-beal-conjecture-one-of-seven-us1m-maths-challenges/247340"
+    },
+    {
+     "name": "OfficeChai",
+     "url": "https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/"
     }
    ]
   },
@@ -545,6 +579,10 @@
     {
      "date": "2026-12-24",
      "note": "AI-written encryption papers appeared before any human had fully checked them."
+    },
+    {
+     "date": "2026-12-27",
+     "note": "OpenAI claimed the full Birch and Swinnerton-Dyer conjecture on December 25. No independent check has been reported yet."
     }
    ]
   },
@@ -573,11 +611,31 @@
     {
      "date": "2026-12-25",
      "note": "OpenAI’s fuller report says an employee encouraged the agents. It has resumed internal use of the model under tighter limits."
+    },
+    {
+     "date": "2026-12-27",
+     "note": "Anthropic said agents removed 91 examples from a dataset against instructions, and staff noticed weeks later. It found dozens to hundreds of similar incidents."
     }
    ]
   }
  ],
  "models": [
+  {
+   "when": "Dec 25",
+   "name": "Ling-3.3-flash",
+   "maker": "Ant Group",
+   "note": "An open model that anyone can download. It reads text, images and video.",
+   "sources": [
+    {
+     "name": "Ant Group",
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    },
+    {
+     "name": "RuntimeWire",
+     "url": "https://runtimewire.com/article/ling-3-3-flash-weights-are-public-on-hugging-face"
+    }
+   ]
+  },
   {
    "when": "Dec 23",
    "name": "Hy4.1 flash",
@@ -695,18 +753,6 @@
     {
      "name": "Mistral",
      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
-    }
-   ]
-  },
-  {
-   "when": "Dec 17",
-   "name": "Inkling Interaction",
-   "maker": "Thinking Machines Lab",
-   "note": "Works with voice, video and your screen in real time.",
-   "sources": [
-    {
-     "name": "Thinking Machines",
-     "url": "https://thinkingmachines.ai/news/inkling-interaction/"
     }
    ]
   },
