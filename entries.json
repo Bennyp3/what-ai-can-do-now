@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "lead": {
   "title": "AI is learning to read what the camera didn’t show",
   "body": "Since GPT-6.3 Astra arrived on December 11, people have used it to read handwriting from a moving pen, rebuild shredded pages and play a record from silent video. Independent tests back the handwriting result. The shredding evidence is mixed, and tests of lip reading and PIN guessing disagree."
@@ -118,13 +118,17 @@
    "number": "58 years",
    "numberLabel": "that the dot went publicly unnoticed, says the researcher who posted it",
    "what": "Nitarshan Rajkumar asked Claude Opus 5.6 for photos of nuclear tests taken from space. It pointed to a small bright dot over western China in an Apollo 8 photo, taken the day China tested a hydrogen bomb. Two weapons experts say the timing fits, and one says Apollo 8 “almost certainly” caught the flash.",
-   "catch": "Rajkumar works for Anthropic, which makes Claude, and one of the experts used to. NASA has no record of the exact moment of the photo, and one set of its figures puts it about 17 minutes after the blast. Clouds hid the exact spot.",
+   "catch": "Rajkumar works for Anthropic, which makes Claude, and one of the experts used to. NASA has no record of the exact moment. Its 1969 index even places the photo days earlier, though an analyst who compared cloud patterns disagrees. Notes with one expert’s own analysis say the identification “remains open”.",
    "future": "Old public photo archives could be searched for events nobody noticed.",
    "who": "Nitarshan Rajkumar of Anthropic",
    "sources": [
     {
      "name": "The Next Web",
      "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/health/did-apollo-8-photograph-chinas-nuclear-blast-a-texas-paper-holds-a-clue/"
     }
    ]
   },
@@ -299,6 +303,46 @@
     {
      "name": "The Next Web, on heise’s tests",
      "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera"
+    }
+   ]
+  },
+  {
+   "id": "photo-part",
+   "added": "2026-12-28",
+   "status": "Claim",
+   "title": "Designing a spare part that fits from one photo",
+   "number": "1 of 3",
+   "numberLabel": "models made a part that fit, in both rounds of one writer’s test",
+   "what": "Patrick Campanale of How-To Geek showed three models a photo of an Xbox controller’s battery cover and 3D-printed what each designed. Only Claude Opus 5.6’s version fit. With more photos and the model number, it fit again and the others missed again.",
+   "catch": "It was one simple part, with one try per model each round. The models ran at different settings, and the first fit had small gaps. Details of this part are easy to find online, which may have helped.",
+   "future": "People could print small replacement parts instead of throwing things away.",
+   "who": "Patrick Campanale of How-To Geek",
+   "sources": [
+    {
+     "name": "How-To Geek",
+     "url": "https://www.howtogeek.com/i-asked-opus-56-gpt-63-astra-and-gemini-neon-to-design-a-replacement-part-from-one-photo-and-only-one-of-them-fit/"
+    }
+   ]
+  },
+  {
+   "id": "chess-human",
+   "added": "2026-12-28",
+   "status": "Claim",
+   "title": "Giving a strong club chess player a real fight",
+   "number": "2 of 5",
+   "numberLabel": "games won by GPT-6.2 Astra against a player rated about 2100",
+   "what": "A software engineer played five long games against each of two models. GPT-6.2 Astra won two and lost three. Claude Fable 5.2 lost all five and tried at least one illegal move in every game.",
+   "catch": "Ten games is a small sample, the player says they are rusty, and the two models ran at different settings. The player saw no sign of outside chess tools, but could not rule them out completely.",
+   "future": "General chatbots could become decent practice partners, without being built for chess.",
+   "who": "the software engineer behind the blog",
+   "sources": [
+    {
+     "name": "Player’s blog",
+     "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51083908"
     }
    ]
   },
@@ -487,10 +531,10 @@
    "title": "Settling math problems that stood for decades",
    "number": "25 of 68",
    "numberLabel": "open Erdős problems solved by GPT-Ada in tests by Epoch AI",
-   "what": "Epoch AI tested models on 68 math problems nobody had solved as of August. OpenAI’s GPT-Ada solved 25, with each proof checked by computer. Quanta reports AI has also settled major questions in four fields of math. OpenAI says its models proved the Beal conjecture and, on December 25, the full Birch and Swinnerton-Dyer conjecture.",
-   "catch": "GPT-Ada is not open to the public. OpenAI’s big proofs have not been peer reviewed, and no independent check of the December 25 papers has been reported. Computer checks of earlier proofs passed, but an MIT mathematician said that does not settle whether they prove what the papers claim.",
+   "what": "Epoch AI tested models on 68 math problems nobody had solved as of August. OpenAI’s GPT-Ada solved 25, with each proof checked by computer. An Anthropic mathematician posted a proof of the Riemann hypothesis made with Claude, and OpenAI says its models proved the Beal conjecture and, on December 25, the full Birch and Swinnerton-Dyer conjecture.",
+   "catch": "GPT-Ada is not open to the public. Outside groups confirmed by computer that the Riemann proof is correct, but it is 17 million lines of code with no version people can read. OpenAI’s big proofs have not been peer reviewed, and no independent check of the December 25 papers has been reported.",
    "future": "Mathematicians may spend more time choosing questions and understanding machine-made proofs. Faster math could reach physics, engineering and encryption.",
-   "who": "Epoch AI, OpenAI and other AI researchers",
+   "who": "Epoch AI, OpenAI, Anthropic and other AI researchers",
    "sources": [
     {
      "name": "Epoch AI",
@@ -501,16 +545,20 @@
      "url": "https://cryptobriefing.com/gpt-ada-solves-25-erdos-problems/"
     },
     {
-     "name": "Quanta",
-     "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
-    },
-    {
      "name": "Malay Mail",
      "url": "https://www.malaymail.com/news/life/2026/12/16/openai-says-ai-cracked-beal-conjecture-one-of-seven-us1m-maths-challenges/247340"
     },
     {
      "name": "OfficeChai",
      "url": "https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/"
+    },
+    {
+     "name": "OfficeChai, on the Riemann proof",
+     "url": "https://officechai.com/ai/riemann-proof-is-so-satisfying-uses-both-old-and-new-ideas-fields-medal-winner-jacob-tsimerman/"
+    },
+    {
+     "name": "Quanta",
+     "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
     }
    ]
   },
@@ -583,6 +631,10 @@
     {
      "date": "2026-12-27",
      "note": "OpenAI claimed the full Birch and Swinnerton-Dyer conjecture on December 25. No independent check has been reported yet."
+    },
+    {
+     "date": "2026-12-28",
+     "note": "A computer-checked proof of the Riemann hypothesis runs to 17 million lines, and mathematicians are still working out what it says."
     }
    ]
   },
@@ -649,6 +701,22 @@
     {
      "name": "RuntimeWire",
      "url": "https://runtimewire.com/article/tencent-releases-hy4-1-flash-weights-for-self-hosting-outside-workbuddy"
+    }
+   ]
+  },
+  {
+   "when": "Dec 23",
+   "name": "GLM-5.4 (open version)",
+   "maker": "Z.ai",
+   "note": "The model came out earlier. Now anyone can download it. Text only.",
+   "sources": [
+    {
+     "name": "Z.ai",
+     "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+     "name": "SurePrompts",
+     "url": "https://sureprompts.com/whats-new-in-ai/2026-12-24-zai-glm-5-4-open-weights-loop-transformer"
     }
    ]
   },
@@ -741,18 +809,6 @@
     {
      "name": "Prime Intellect",
      "url": "https://primeintellect.ai/blog/intellect-4"
-    }
-   ]
-  },
-  {
-   "when": "Dec 17",
-   "name": "Mistral 5 Flash and Nano",
-   "maker": "Mistral AI",
-   "note": "Low-cost models that read text and images.",
-   "sources": [
-    {
-     "name": "Mistral",
-     "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
     }
    ]
   },

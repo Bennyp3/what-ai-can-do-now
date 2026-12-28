@@ -128,5 +128,30 @@
   "date": "2026-12-27",
   "item": "Anthropic Model 7 reports",
   "why": "Unreleased model, source mostly paywalled"
+ },
+ {
+  "date": "2026-12-28",
+  "item": "Delaunay stretch factor proof by Ramulus, arXiv 2612.41435",
+  "why": "Checked only by its authors, very technical"
+ },
+ {
+  "date": "2026-12-28",
+  "item": "Disappearing star in NGC 253",
+  "why": "No write-up found yet, worth another look"
+ },
+ {
+  "date": "2026-12-28",
+  "item": "GPT-Ada agents hand-build a language model, Vals AI",
+  "why": "Published December 21, people steered the agents"
+ },
+ {
+  "date": "2026-12-28",
+  "item": "Program that beats a small neural network",
+  "why": "Self-reported, very technical"
+ },
+ {
+  "date": "2026-12-28",
+  "item": "London rebuilt by 250+ agents",
+  "why": "Repeats the Manhattan demo"
  }
 ]
