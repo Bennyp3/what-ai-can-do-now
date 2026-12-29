@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "lead": {
   "title": "AI is learning to read what the camera didn’t show",
   "body": "Since GPT-6.3 Astra arrived on December 11, people have used it to read handwriting from a moving pen, rebuild shredded pages and play a record from silent video. Independent tests back the handwriting result. The shredding evidence is mixed, and tests of lip reading and PIN guessing disagree."
@@ -45,13 +45,17 @@
    "added": "2026-12-24",
    "status": "Tested",
    "title": "Reading handwriting from the pen’s movement, without seeing the paper",
-   "number": "50%",
-   "numberLabel": "exact on the first guess, GPT-6.3 Astra at high effort",
-   "what": "People filmed only a hand and pen, and the model worked out the words. A reporter at The Verge got his short sentences back word for word several times. A separate 72-recording test found that Claude Opus 5.6 and Gemini 4 Neon can do it too, less often. The German outlet heise also had GPT-6.3 Astra read six texts this way, and it got all six.",
-   "catch": "It needs high reasoning settings and usually extra tools. Without tools, most models scored close to zero at the high setting.",
+   "number": "93%",
+   "numberLabel": "of words exact in a new 100-video test without sound, by GPT-6.3 Astra",
+   "what": "People filmed only a hand and pen, and the model worked out the words. A reporter at The Verge got his short sentences back word for word several times. A 72-recording test found GPT-6.3 Astra exact on the first guess half the time, with Claude Opus 5.6 and Gemini 4 Neon less often. In a new 100-video test of single words, only GPT-6.3 Astra got any complete words, out of five models. The German outlet heise also had GPT-6.3 Astra read six texts this way, and it got all six.",
+   "catch": "The new test used single English words, not everyday notes, and has not been peer reviewed. In the earlier test, it needed high reasoning settings and usually extra tools. Without tools, most models there scored close to zero at the high setting.",
    "future": "Any video of someone taking notes could become readable later, when stronger models look at it again.",
-   "who": "social media users, The Verge and researcher Greg Kocher",
+   "who": "social media users, The Verge, researcher Greg Kocher and the PEN-EVAL team",
    "sources": [
+    {
+     "name": "PEN-EVAL paper on arXiv",
+     "url": "https://arxiv.org/abs/2612.44715"
+    },
     {
      "name": "LessWrong",
      "url": "https://www.lesswrong.com/posts/yswMGMDtimDxyjA6E/your-pen-leaks-frontier-ai-agents-recover-hidden-handwriting"
@@ -117,8 +121,8 @@
    "title": "Spotting a likely nuclear test in a 1968 moon mission photo",
    "number": "58 years",
    "numberLabel": "that the dot went publicly unnoticed, says the researcher who posted it",
-   "what": "Nitarshan Rajkumar asked Claude Opus 5.6 for photos of nuclear tests taken from space. It pointed to a small bright dot over western China in an Apollo 8 photo, taken the day China tested a hydrogen bomb. Two weapons experts say the timing fits, and one says Apollo 8 “almost certainly” caught the flash.",
-   "catch": "Rajkumar works for Anthropic, which makes Claude, and one of the experts used to. NASA has no record of the exact moment. Its 1969 index even places the photo days earlier, though an analyst who compared cloud patterns disagrees. Notes with one expert’s own analysis say the identification “remains open”.",
+   "what": "Nitarshan Rajkumar asked Claude Opus 5.6 for photos of nuclear tests taken from space. It pointed to a small bright dot over western China in an Apollo 8 photo, taken the day China tested a hydrogen bomb. Several experts now find it convincing, including astronomer Jonathan McDowell, who said “I believe it.” A follow-up analysis places the flash at China’s test site.",
+   "catch": "Rajkumar works for Anthropic, which makes Claude, and one of the experts used to. NASA has no record of the exact moment. Its 1969 index even places the photo days earlier, though an analyst who compared cloud patterns disagrees. That follow-up was done by AI agents, and no outside expert has checked it. Notes with one expert’s own analysis say the identification “remains open”.",
    "future": "Old public photo archives could be searched for events nobody noticed.",
    "who": "Nitarshan Rajkumar of Anthropic",
    "sources": [
@@ -129,6 +133,14 @@
     {
      "name": "Dallas Express",
      "url": "https://dallasexpress.com/health/did-apollo-8-photograph-chinas-nuclear-blast-a-texas-paper-holds-a-clue/"
+    },
+    {
+     "name": "PetaPixel",
+     "url": "https://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/"
+    },
+    {
+     "name": "Rupert Deese’s follow-up",
+     "url": "https://rh.deese.org/posts/apollo-8-flash/"
     }
    ]
   },
@@ -211,17 +223,43 @@
    ]
   },
   {
+   "id": "vanished-star",
+   "added": "2026-12-29",
+   "status": "Claim",
+   "title": "Spotting a star that vanished from old Hubble photos",
+   "number": "10–30%",
+   "numberLabel": "chance it collapsed without exploding, by the write-up’s own estimate",
+   "what": "Will DePue used GPT-6.3 Astra to hunt for fading stars and reported one in the galaxy NGC 253. Varun Mathur, an independent researcher, then went back to the Hubble images with Claude’s help. He found the star was visible in 2006 and gone by 2020.",
+   "catch": "Nobody knows why it vanished. It may have flared up unseen, or still be there behind dust. Mathur says the data “do not decide”. His paper has not been peer reviewed, and AI wrote its code and first draft.",
+   "future": "Old telescope archives could be searched for stars that quietly turn into black holes.",
+   "who": "Will DePue and Varun Mathur",
+   "sources": [
+    {
+     "name": "Mathur’s paper on Zenodo",
+     "url": "https://zenodo.org/records/25650787"
+    },
+    {
+     "name": "AGI Hunt",
+     "url": "https://agihunt.info/en/p/1a2af56336963409a6a44d58128"
+    }
+   ]
+  },
+  {
    "id": "dwarf-planets",
    "added": "2026-12-24",
    "status": "Tested",
    "title": "Helping newcomers find possible dwarf planets",
-   "number": "2 objects",
-   "numberLabel": "both still candidates, neither officially a dwarf planet",
-   "what": "Nolan Koblischke, who studies galaxies, had Claude write a program to search old telescope archives and found one object. An MIT-led team found the same object without knowing of that work. Separately, a trio of amateurs found another in Rubin Observatory images with code Claude helped write.",
+   "number": "3 objects",
+   "numberLabel": "all still candidates, none officially a dwarf planet",
+   "what": "Nolan Koblischke, who studies galaxies, had Claude Fable 5.2 write a program to search old telescope archives and found one object. An MIT-led team found the same object without knowing of that work. Separately, a trio of amateurs found two others in Rubin Observatory images with code Claude helped write.",
    "catch": "Claude wrote and fixed search code. It did not scan the sky itself. One Harvard astronomer said the search steps were not clear enough. Size estimates are rough because they depend on how reflective each object is.",
    "future": "Huge public datasets in astronomy, climate and biology could be searched by curious people who never learned to code.",
    "who": "Nolan Koblischke; Joshua Wolk, Luke Farritor and Will DePue",
    "sources": [
+    {
+     "name": "CNN, on ABC17 News",
+     "url": "https://abc17news.com/cnn-other/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/"
+    },
     {
      "name": "XenoSpectrum",
      "url": "https://xenospectrum.com/en/tess-tno-2-ai-dwarf-planet-candidate-subaru/"
@@ -532,7 +570,7 @@
    "number": "25 of 68",
    "numberLabel": "open Erdős problems solved by GPT-Ada in tests by Epoch AI",
    "what": "Epoch AI tested models on 68 math problems nobody had solved as of August. OpenAI’s GPT-Ada solved 25, with each proof checked by computer. An Anthropic mathematician posted a proof of the Riemann hypothesis made with Claude, and OpenAI says its models proved the Beal conjecture and, on December 25, the full Birch and Swinnerton-Dyer conjecture.",
-   "catch": "GPT-Ada is not open to the public. Outside groups confirmed by computer that the Riemann proof is correct, but it is 17 million lines of code with no version people can read. OpenAI’s big proofs have not been peer reviewed, and no independent check of the December 25 papers has been reported.",
+   "catch": "GPT-Ada is not open to the public. Outside groups confirmed by computer that the Riemann proof is correct, but it is 17 million lines of code with no version people can read. OpenAI’s big proofs have not been peer reviewed. An MIT mathematician is checking the December 25 proofs by computer. By December 27, 70 of 88 checks had passed and none had rejected a proof, but the main one was unfinished.",
    "future": "Mathematicians may spend more time choosing questions and understanding machine-made proofs. Faster math could reach physics, engineering and encryption.",
    "who": "Epoch AI, OpenAI, Anthropic and other AI researchers",
    "sources": [
@@ -551,6 +589,10 @@
     {
      "name": "OfficeChai",
      "url": "https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/"
+    },
+    {
+     "name": "MIT check of the December 25 proofs",
+     "url": "https://math.mit.edu/~drew/full-bsd/"
     },
     {
      "name": "OfficeChai, on the Riemann proof",
@@ -595,6 +637,10 @@
     {
      "date": "2026-12-24",
      "note": "A 72-recording test supports pen reading. Lip reading and PIN guessing remain inconsistent."
+    },
+    {
+     "date": "2026-12-29",
+     "note": "In a new 100-video test, GPT-6.3 Astra read 93% of handwritten words from the pen’s movement alone, without sound."
     }
    ]
   },
@@ -635,6 +681,10 @@
     {
      "date": "2026-12-28",
      "note": "A computer-checked proof of the Riemann hypothesis runs to 17 million lines, and mathematicians are still working out what it says."
+    },
+    {
+     "date": "2026-12-29",
+     "note": "An independent computer check of OpenAI’s December 25 proofs is under way at MIT. It had passed 70 of 88 checks by December 27."
     }
    ]
   },

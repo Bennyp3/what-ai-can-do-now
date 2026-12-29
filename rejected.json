@@ -153,5 +153,30 @@
   "date": "2026-12-28",
   "item": "London rebuilt by 250+ agents",
   "why": "Repeats the Manhattan demo"
+ },
+ {
+  "date": "2026-12-29",
+  "item": "Agent2Body humanoid robot control, arXiv 2612.43096",
+  "why": "Full paper could not be opened, so real robot or simulation is unclear. Worth another look"
+ },
+ {
+  "date": "2026-12-29",
+  "item": "TIC 38515255 planet candidate",
+  "why": "Posted December 18, no outside check yet. Worth another look"
+ },
+ {
+  "date": "2026-12-29",
+  "item": "Off the Record review of Astra demos, arXiv 2612.29847",
+  "why": "Published December 18, reviews clips we already cite"
+ },
+ {
+  "date": "2026-12-29",
+  "item": "Morris worm source code recovery",
+  "why": "No AI model credited with the find"
+ },
+ {
+  "date": "2026-12-29",
+  "item": "Claymation with Three.js",
+  "why": "A coding demo, model not confirmed"
  }
 ]
