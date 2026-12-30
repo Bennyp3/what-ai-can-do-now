@@ -178,5 +178,30 @@
   "date": "2026-12-29",
   "item": "Claymation with Three.js",
   "why": "A coding demo, model not confirmed"
+ },
+ {
+  "date": "2026-12-30",
+  "item": "PhotonBench chip design, arXiv 2612.46612",
+  "why": "Very technical, simulation only"
+ },
+ {
+  "date": "2026-12-30",
+  "item": "Stroke prediction models written by AI, arXiv 2612.42073",
+  "why": "Published December 25, authors call the test favourable"
+ },
+ {
+  "date": "2026-12-30",
+  "item": "Rebuilding the Coolors site from a screen recording",
+  "why": "A coding demo, and much of it was faked"
+ },
+ {
+  "date": "2026-12-30",
+  "item": "Nemotron 4 beats Claude Fable 5.2",
+  "why": "Unreleased model, one unverified post"
+ },
+ {
+  "date": "2026-12-30",
+  "item": "Reading a screen through a paper-covered webcam",
+  "why": "One self-reported test from December 15, spying risk"
  }
 ]

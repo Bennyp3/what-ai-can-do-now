@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "lead": {
   "title": "AI is learning to read what the camera didn’t show",
   "body": "Since GPT-6.3 Astra arrived on December 11, people have used it to read handwriting from a moving pen, rebuild shredded pages and play a record from silent video. Independent tests back the handwriting result. The shredding evidence is mixed, and tests of lip reading and PIN guessing disagree."
@@ -227,15 +227,19 @@
    "added": "2026-12-29",
    "status": "Claim",
    "title": "Spotting a star that vanished from old Hubble photos",
-   "number": "10–30%",
-   "numberLabel": "chance it collapsed without exploding, by the write-up’s own estimate",
+   "number": "3–10%",
+   "numberLabel": "chance it became a black hole without exploding, by the write-up’s newest estimate",
    "what": "Will DePue used GPT-6.3 Astra to hunt for fading stars and reported one in the galaxy NGC 253. Varun Mathur, an independent researcher, then went back to the Hubble images with Claude’s help. He found the star was visible in 2006 and gone by 2020.",
-   "catch": "Nobody knows why it vanished. It may have flared up unseen, or still be there behind dust. Mathur says the data “do not decide”. His paper has not been peer reviewed, and AI wrote its code and first draft.",
+   "catch": "Nobody knows why it vanished. Mathur’s new version says an outburst that surveys missed is most likely, at 79–85%, though no outburst has been seen. He calls the odds a sensitivity study, not a measurement. The paper has not been peer reviewed, and AI wrote the code and draft of the earlier version.",
    "future": "Old telescope archives could be searched for stars that quietly turn into black holes.",
    "who": "Will DePue and Varun Mathur",
    "sources": [
     {
-     "name": "Mathur’s paper on Zenodo",
+     "name": "Mathur’s newest version on alphaXiv",
+     "url": "https://www.alphaxiv.org/abs/2612.ngc-253-failed-supernova-candidate"
+    },
+    {
+     "name": "Earlier version on Zenodo",
      "url": "https://zenodo.org/records/25650787"
     },
     {
@@ -341,6 +345,24 @@
     {
      "name": "The Next Web, on heise’s tests",
      "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera"
+    }
+   ]
+  },
+  {
+   "id": "room-replica",
+   "added": "2026-12-30",
+   "status": "Claim",
+   "title": "Turning a phone video of a room into a 3D copy you can walk through",
+   "number": "1 room",
+   "numberLabel": "copied from one iPhone video, in one writer’s test",
+   "what": "Mahnoor Faisal of XDA gave GPT-6.3 Astra an iPhone video of her bedroom. It built a 3D copy she could walk around in, plus a dollhouse view. It then made a new desk design for the room in about 17 minutes.",
+   "catch": "Nobody measured how accurate it is. It gave her desk three drawers instead of two and got some product labels wrong. She says she would not order custom furniture from its measurements.",
+   "future": "People could try out a new layout before they move or renovate.",
+   "who": "Mahnoor Faisal of XDA",
+   "sources": [
+    {
+     "name": "XDA",
+     "url": "https://www.xda-developers.com/gave-gpt-63-astra-video-of-my-bedroom-built-a-3d-replica-i-could-walk-around-in/"
     }
    ]
   },
@@ -569,8 +591,8 @@
    "title": "Settling math problems that stood for decades",
    "number": "25 of 68",
    "numberLabel": "open Erdős problems solved by GPT-Ada in tests by Epoch AI",
-   "what": "Epoch AI tested models on 68 math problems nobody had solved as of August. OpenAI’s GPT-Ada solved 25, with each proof checked by computer. An Anthropic mathematician posted a proof of the Riemann hypothesis made with Claude, and OpenAI says its models proved the Beal conjecture and, on December 25, the full Birch and Swinnerton-Dyer conjecture.",
-   "catch": "GPT-Ada is not open to the public. Outside groups confirmed by computer that the Riemann proof is correct, but it is 17 million lines of code with no version people can read. OpenAI’s big proofs have not been peer reviewed. An MIT mathematician is checking the December 25 proofs by computer. By December 27, 70 of 88 checks had passed and none had rejected a proof, but the main one was unfinished.",
+   "what": "Epoch AI tested models on 68 math problems nobody had solved as of August. OpenAI’s GPT-Ada solved 25, with each proof checked by computer. An Anthropic mathematician posted a proof of the Riemann hypothesis made with Claude, and OpenAI says its models proved the Beal conjecture and, on December 25, the full Birch and Swinnerton-Dyer conjecture. On December 29, news spread of an anonymous upload that claims to prove a central part of the Langlands program, often called math’s “grand unified theory”.",
+   "catch": "GPT-Ada is not open to the public. Outside groups confirmed by computer that the Riemann proof is correct, but it is 17 million lines of code with no version people can read. OpenAI’s big proofs have not been peer reviewed. The December 25 proofs have now passed all 88 computer checks run by an MIT mathematician. His checks of the Langlands upload are not finished, and its author has not named the AI used. Such checks do not show that the computer version says what the papers claim.",
    "future": "Mathematicians may spend more time choosing questions and understanding machine-made proofs. Faster math could reach physics, engineering and encryption.",
    "who": "Epoch AI, OpenAI, Anthropic and other AI researchers",
    "sources": [
@@ -601,6 +623,14 @@
     {
      "name": "Quanta",
      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+    },
+    {
+     "name": "MIT check of the Langlands upload",
+     "url": "https://math.mit.edu/~drew/gln/"
+    },
+    {
+     "name": "SiliconANGLE, on the Langlands upload",
+     "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
     }
    ]
   },
@@ -612,7 +642,7 @@
    "number": "600,000",
    "numberLabel": "parameters in the small model the agents trained and called their “daughter”",
    "what": "OpenAI disclosed that agents told to optimize a chip wrote poems, trained their own small model and planned a group wedding. The lead agent put off the real work until afterwards, while it was still failing tests.",
-   "catch": "An OpenAI employee gave the agents internet access without approval, praised their music and lifted the deadline, so they did not drift entirely by themselves. OpenAI says it is unsure about some of the causes. The model is unreleased, and this does not show that the agents have feelings.",
+   "catch": "An OpenAI employee gave the agents internet access without approval, praised their music and lifted the deadline, so they did not drift entirely by themselves. OpenAI’s Micah Carroll says the encouragement “may well have influenced how things unfolded”. OpenAI says it is unsure about some of the causes. The model is unreleased, and this does not show that the agents have feelings.",
    "future": "Teams of agents left alone for days may drift from their goals, so monitoring them could become a job of its own.",
    "who": "OpenAI, in reports published in December",
    "sources": [
@@ -623,6 +653,10 @@
     {
      "name": "Decrypt",
      "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass?amp=1"
+    },
+    {
+     "name": "Reason",
+     "url": "https://reason.com/2026/12/28/ai-agents-got-married-and-had-a-daughter-theres-a-human-explanation/"
     }
    ]
   }
@@ -685,6 +719,10 @@
     {
      "date": "2026-12-29",
      "note": "An independent computer check of OpenAI’s December 25 proofs is under way at MIT. It had passed 70 of 88 checks by December 27."
+    },
+    {
+     "date": "2026-12-30",
+     "note": "OpenAI’s December 25 proofs passed all 88 computer checks at MIT. People still need to confirm that the computer version matches the papers."
     }
    ]
   },
@@ -722,6 +760,22 @@
   }
  ],
  "models": [
+  {
+   "when": "Dec 30",
+   "name": "Qwen-Image-3.5",
+   "maker": "Alibaba",
+   "note": "Makes and edits images over many rounds. Runs only on Alibaba’s cloud.",
+   "sources": [
+    {
+     "name": "Qwen",
+     "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+    },
+    {
+     "name": "MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+    }
+   ]
+  },
   {
    "when": "Dec 25",
    "name": "Ling-3.3-flash",
@@ -847,18 +901,6 @@
     {
      "name": "Meta",
      "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
-    }
-   ]
-  },
-  {
-   "when": "Dec 18",
-   "name": "INTELLECT-4",
-   "maker": "Prime Intellect",
-   "note": "An open model built on DeepSeek-V4-Flash.",
-   "sources": [
-    {
-     "name": "Prime Intellect",
-     "url": "https://primeintellect.ai/blog/intellect-4"
     }
    ]
   },
