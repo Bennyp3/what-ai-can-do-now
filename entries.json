@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "lead": {
   "title": "AI is learning to read what the camera didn’t show",
   "body": "Since GPT-6.3 Astra arrived on December 11, people have used it to read handwriting from a moving pen, rebuild shredded pages and play a record from silent video. Independent tests back the handwriting result. The shredding evidence is mixed, and tests of lip reading and PIN guessing disagree."
@@ -47,8 +47,8 @@
    "title": "Reading handwriting from the pen’s movement, without seeing the paper",
    "number": "93%",
    "numberLabel": "of words exact in a new 100-video test without sound, by GPT-6.3 Astra",
-   "what": "People filmed only a hand and pen, and the model worked out the words. A reporter at The Verge got his short sentences back word for word several times. A 72-recording test found GPT-6.3 Astra exact on the first guess half the time, with Claude Opus 5.6 and Gemini 4 Neon less often. In a new 100-video test of single words, only GPT-6.3 Astra got any complete words, out of five models. The German outlet heise also had GPT-6.3 Astra read six texts this way, and it got all six.",
-   "catch": "The new test used single English words, not everyday notes, and has not been peer reviewed. In the earlier test, it needed high reasoning settings and usually extra tools. Without tools, most models there scored close to zero at the high setting.",
+   "what": "People filmed only a hand and pen, and the model worked out the words. A reporter at The Verge got his short sentences back word for word several times. A 72-recording test found GPT-6.3 Astra exact on the first guess half the time, with Claude Opus 5.6 and Gemini 4 Neon less often. In a new 100-video test of single words, only GPT-6.3 Astra got any complete words, out of five models. A writer at XDA found it could also make out simple drawings and shapes. The German outlet heise also had GPT-6.3 Astra read six texts this way, and it got all six.",
+   "catch": "The new test used single English words, not everyday notes, and has not been peer reviewed. At XDA, a random eight-character code took several hints. In the earlier 72-recording test, it needed high reasoning settings and usually extra tools. Without tools, most models there scored close to zero at the high setting.",
    "future": "Any video of someone taking notes could become readable later, when stronger models look at it again.",
    "who": "social media users, The Verge, researcher Greg Kocher and the PEN-EVAL team",
    "sources": [
@@ -67,6 +67,10 @@
     {
      "name": "The Next Web, on heise’s tests",
      "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera"
+    },
+    {
+     "name": "XDA",
+     "url": "https://www.xda-developers.com/gave-gpt-63-astra-six-different-videos-of-hand-movements-figured-out-what-i-was-writing-drawing/"
     }
    ]
   },
@@ -349,6 +353,28 @@
    ]
   },
   {
+   "id": "switch-dock",
+   "added": "2026-12-31",
+   "status": "Claim",
+   "title": "Turning an ordinary USB-C hub into a Switch 2 dock",
+   "number": "1,907 bytes",
+   "numberLabel": "of new code added to the hub",
+   "what": "Gabriel de Rezende Gonçalves, a software engineer in Brazil, wanted a cheap hub to work as a Nintendo Switch 2 dock. GPT-6.3 Astra and Gemini Neon helped him read the hub’s built-in software and write a patch. It now shows 4K video on a TV and charges the console.",
+   "catch": "He tested one hub and one console, and nobody else is known to have repeated it. It took seven rounds, and part of the fix came from another developer. A failed update can break the hub for good.",
+   "future": "Hobbyists without lab equipment could add features to gadgets they already own.",
+   "who": "Gabriel de Rezende Gonçalves",
+   "sources": [
+    {
+     "name": "Tom’s Hardware",
+     "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock"
+    },
+    {
+     "name": "Project page on GitHub",
+     "url": "https://github.com/gabireze/baseus-bs-oh102-switch2-dock"
+    }
+   ]
+  },
+  {
    "id": "room-replica",
    "added": "2026-12-30",
    "status": "Claim",
@@ -527,6 +553,24 @@
    ]
   },
   {
+   "id": "cell-tracking",
+   "added": "2026-12-31",
+   "status": "Claim",
+   "title": "Tracking moving parts in microscope videos",
+   "number": "23 of 24",
+   "numberLabel": "targets followed in at least 95% of the frames, in jellyfish videos",
+   "what": "Two researchers had Claude Opus 5.6 mark targets in microscope videos, a job that takes people hours. In four jellyfish recordings, its clicks were as accurate as a person’s.",
+   "catch": "This is a small test by the authors, not yet peer reviewed. The model missed faint tails in a video of sperm cells and once followed the wrong organ. A person still has to pick the targets and check the results.",
+   "future": "Labs could spend less time marking videos by hand.",
+   "who": "Leonidas Zimianitis and Dushan N. Wadduwage",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.48593"
+    }
+   ]
+  },
+  {
    "id": "two-hand-robot",
    "added": "2026-12-25",
    "status": "Tested",
@@ -545,6 +589,28 @@
     {
      "name": "arXiv",
      "url": "https://arxiv.org/abs/2612.40532"
+    }
+   ]
+  },
+  {
+   "id": "piano-robot",
+   "added": "2026-12-31",
+   "status": "Claim",
+   "title": "Helping a two-handed robot practice piano until it was flawless",
+   "number": "245 to 0",
+   "numberLabel": "wrong notes in a 45-second stretch of Mozart’s Turkish March",
+   "what": "A real two-handed robot learned piano pieces from videos of people. Claude Opus 5.5 and GPT-6.3 Astra ran its practice loop, using each real attempt to improve a simulation it then trained in.",
+   "catch": "A separate trained program plays the notes, not the chat models. The results come from the team itself, and its summary does not say how often the perfect run repeats.",
+   "future": "Robots could improve through practice, with fewer engineers correcting them.",
+   "who": "Hanjiang Hu and colleagues, with videos from Persim Labs",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.46234"
+    },
+    {
+     "name": "Persim Labs",
+     "url": "https://persimlabs.ai/blog/announcement/#closing-loop"
     }
    ]
   },
@@ -592,7 +658,7 @@
    "number": "25 of 68",
    "numberLabel": "open Erdős problems solved by GPT-Ada in tests by Epoch AI",
    "what": "Epoch AI tested models on 68 math problems nobody had solved as of August. OpenAI’s GPT-Ada solved 25, with each proof checked by computer. An Anthropic mathematician posted a proof of the Riemann hypothesis made with Claude, and OpenAI says its models proved the Beal conjecture and, on December 25, the full Birch and Swinnerton-Dyer conjecture. On December 29, news spread of an anonymous upload that claims to prove a central part of the Langlands program, often called math’s “grand unified theory”.",
-   "catch": "GPT-Ada is not open to the public. Outside groups confirmed by computer that the Riemann proof is correct, but it is 17 million lines of code with no version people can read. OpenAI’s big proofs have not been peer reviewed. The December 25 proofs have now passed all 88 computer checks run by an MIT mathematician. His checks of the Langlands upload are not finished, and its author has not named the AI used. Such checks do not show that the computer version says what the papers claim.",
+   "catch": "GPT-Ada is not open to the public. Outside groups confirmed by computer that the Riemann proof is correct, but it is 17 million lines of code with no version people can read. OpenAI’s big proofs have not been peer reviewed. The December 25 proofs have now passed all 88 computer checks run by an MIT mathematician. The Langlands upload has passed six of his eight checks. The other two gave no verdict because the file is too large. Its author has not named the AI used. Such checks do not show that the computer version says what the papers claim.",
    "future": "Mathematicians may spend more time choosing questions and understanding machine-made proofs. Faster math could reach physics, engineering and encryption.",
    "who": "Epoch AI, OpenAI, Anthropic and other AI researchers",
    "sources": [

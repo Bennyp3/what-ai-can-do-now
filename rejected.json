@@ -156,11 +156,6 @@
  },
  {
   "date": "2026-12-29",
-  "item": "Agent2Body humanoid robot control, arXiv 2612.43096",
-  "why": "Full paper could not be opened, so real robot or simulation is unclear. Worth another look"
- },
- {
-  "date": "2026-12-29",
   "item": "TIC 38515255 planet candidate",
   "why": "Posted December 18, no outside check yet. Worth another look"
  },
@@ -203,5 +198,35 @@
   "date": "2026-12-30",
   "item": "Reading a screen through a paper-covered webcam",
   "why": "One self-reported test from December 15, spying risk"
+ },
+ {
+  "date": "2026-12-31",
+  "item": "Agent2Body humanoid robot control, arXiv 2612.43096",
+  "why": "Very probably simulation only, full paper still could not be opened"
+ },
+ {
+  "date": "2026-12-31",
+  "item": "MH370 found by Astra",
+  "why": "Fact-checked, no evidence"
+ },
+ {
+  "date": "2026-12-31",
+  "item": "Astra shows the Moon landing was faked",
+  "why": "Fact-checked as false, the clip was a joke"
+ },
+ {
+  "date": "2026-12-31",
+  "item": "Claude Opus 5.6 translates a baby’s cry",
+  "why": "The video says the translation is simulated"
+ },
+ {
+  "date": "2026-12-31",
+  "item": "AI beats Pokemon Platinum",
+  "why": "Page could not be read, model not confirmed"
+ },
+ {
+  "date": "2026-12-31",
+  "item": "Video background replacement from a phone clip",
+  "why": "Seen only through an aggregator, no numbers"
  }
 ]
