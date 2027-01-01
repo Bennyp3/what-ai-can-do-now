@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "lead": {
   "title": "AI is learning to read what the camera didn’t show",
   "body": "Since GPT-6.3 Astra arrived on December 11, people have used it to read handwriting from a moving pen, rebuild shredded pages and play a record from silent video. Independent tests back the handwriting result. The shredding evidence is mixed, and tests of lip reading and PIN guessing disagree."
@@ -119,6 +119,36 @@
    ]
   },
   {
+   "id": "paper-audits",
+   "added": "2027-01-01",
+   "status": "Mixed",
+   "title": "Finding errors in published science papers",
+   "number": "185 papers",
+   "numberLabel": "whose authors confirmed an error in their data, a figure or its caption, by December 31",
+   "what": "Small teams are using AI to check published research at a huge scale. Two groups, Blacklight and the Metascience Observatory, used Claude and found over 700 papers with numbers that match computer-generated random ones. Another project, Science Audit, emailed the authors of 1,191 flagged papers, and 415 replied.",
+   "catch": "A flag does not prove fraud. Some of these numbers may be placeholders or simulated data, and AI makes false alarms. Most flagged papers have not been checked by a person. Science Audit does not count its results as an error rate for science.",
+   "future": "Journals could check data before they publish. People will still have to judge which flags matter.",
+   "who": "Blacklight, the Metascience Observatory, Science Audit and others",
+   "sources": [
+    {
+     "name": "Deseret News",
+     "url": "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/"
+    },
+    {
+     "name": "The Factum, on author replies",
+     "url": "https://thefactum.ai/articles/05441bf1-f966-4ddc-a6a4-3f3d3728f26b"
+    },
+    {
+     "name": "DataCamp",
+     "url": "https://www.datacamp.com/blog/ai-discovers-possible-scientific-fraud"
+    },
+    {
+     "name": "Sulat",
+     "url": "https://news.sulat.com/2026/12/27/ai-science-paper-audits/"
+    }
+   ]
+  },
+  {
    "id": "apollo-photo",
    "added": "2026-12-27",
    "status": "Mixed",
@@ -207,10 +237,10 @@
    "title": "Putting shredded documents back together",
    "number": "33 of 48",
    "numberLabel": "scraps placed exactly in one test, with every word still read correctly",
-   "what": "Stanford student Thijs Simonian photographed the shreds of four documents and said GPT-6.3 Astra rebuilt them in 20 minutes. The site AI From U then ran its own test on a page cut into 48 pieces.",
-   "catch": "Simonian spent about an hour and a half laying out the pieces first, and he is a former OpenAI intern. The AI From U scraps were made on a computer, not by a shredder. Simonian also says he placed 9,741 pieces of shredded Epstein files, but 4,276 of those are provisional and nobody has independently checked the result.",
+   "what": "Stanford student Thijs Simonian photographed the shreds of four documents and said GPT-6.3 Astra rebuilt them in 20 minutes. The site AI From U then ran its own test on a page cut into 48 pieces. Engineer Bruce Li found the model placed only 6% of small cross-cut pieces when asked directly. When it could write and run its own code, it rebuilt three mixed pages with no errors in the text he checked.",
+   "catch": "Simonian spent about an hour and a half laying out the pieces first, and he is a former OpenAI intern. The AI From U and Li scraps were made on a computer, not by a shredder. Simonian also says he placed 9,741 pieces of shredded Epstein files, but 4,276 of those are provisional and nobody has independently checked the result.",
    "future": "Archivists could recover damaged records cheaply. Shredding at home may stop being enough for sensitive papers.",
-   "who": "Thijs Simonian and AI From U",
+   "who": "Thijs Simonian, AI From U and Bruce Li",
    "sources": [
     {
      "name": "The Next Web",
@@ -223,6 +253,10 @@
     {
      "name": "Thijs Simonian",
      "url": "https://thijs.net/posts/epstein-files-unshredded"
+    },
+    {
+     "name": "Bruce Li on HackerNoon",
+     "url": "https://hackernoon.com/un-shredding-the-truth-what-gpt-63-astra-taught-us-about-models-harnesses-and-code"
     }
    ]
   },
@@ -657,8 +691,8 @@
    "title": "Settling math problems that stood for decades",
    "number": "25 of 68",
    "numberLabel": "open Erdős problems solved by GPT-Ada in tests by Epoch AI",
-   "what": "Epoch AI tested models on 68 math problems nobody had solved as of August. OpenAI’s GPT-Ada solved 25, with each proof checked by computer. An Anthropic mathematician posted a proof of the Riemann hypothesis made with Claude, and OpenAI says its models proved the Beal conjecture and, on December 25, the full Birch and Swinnerton-Dyer conjecture. On December 29, news spread of an anonymous upload that claims to prove a central part of the Langlands program, often called math’s “grand unified theory”.",
-   "catch": "GPT-Ada is not open to the public. Outside groups confirmed by computer that the Riemann proof is correct, but it is 17 million lines of code with no version people can read. OpenAI’s big proofs have not been peer reviewed. The December 25 proofs have now passed all 88 computer checks run by an MIT mathematician. The Langlands upload has passed six of his eight checks. The other two gave no verdict because the file is too large. Its author has not named the AI used. Such checks do not show that the computer version says what the papers claim.",
+   "what": "Epoch AI tested models on 68 math problems nobody had solved as of August. OpenAI’s GPT-Ada solved 25, with each proof checked by computer. An Anthropic mathematician posted a proof of the Riemann hypothesis made with Claude, and OpenAI says its models proved the Beal conjecture and, on December 25, the full Birch and Swinnerton-Dyer conjecture. On December 29, news spread of an anonymous upload that claims to prove a central part of the Langlands program, often called math’s “grand unified theory”. On December 30 and 31, OpenAI posted about 55 more papers. They claim results on fluid flow (the Navier-Stokes equations), black holes and the grand Riemann hypothesis.",
+   "catch": "GPT-Ada is not open to the public. Outside groups confirmed by computer that the Riemann proof is correct, but it is 17 million lines of code with no version people can read. OpenAI’s big proofs have not been peer reviewed, and no outside check of these newest papers has been reported. The December 25 proofs have now passed all 88 computer checks run by an MIT mathematician. The Langlands upload has passed six of his eight checks. The other two gave no verdict because the file is too large. Its author has not named the AI used. Such checks do not show that the computer version says what the papers claim.",
    "future": "Mathematicians may spend more time choosing questions and understanding machine-made proofs. Faster math could reach physics, engineering and encryption.",
    "who": "Epoch AI, OpenAI, Anthropic and other AI researchers",
    "sources": [
@@ -697,6 +731,14 @@
     {
      "name": "SiliconANGLE, on the Langlands upload",
      "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
+    },
+    {
+     "name": "OpenAI’s math log",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "name": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics"
     }
    ]
   },
@@ -789,6 +831,14 @@
     {
      "date": "2026-12-30",
      "note": "OpenAI’s December 25 proofs passed all 88 computer checks at MIT. People still need to confirm that the computer version matches the papers."
+    },
+    {
+     "date": "2027-01-01",
+     "note": "AI checks are flagging published science papers by the thousand. Authors of 185 have confirmed an error, but most flags are unchecked."
+    },
+    {
+     "date": "2027-01-01",
+     "note": "OpenAI posted about 55 more math and physics papers on December 30 and 31. No outside check has been reported yet."
     }
    ]
   },
@@ -826,6 +876,30 @@
   }
  ],
  "models": [
+  {
+   "when": "Dec 31",
+   "name": "Grok 5 (beta)",
+   "maker": "SpaceX",
+   "note": "For coding, engineering and office work. You have to apply for the beta.",
+   "sources": [
+    {
+     "name": "SpaceX",
+     "url": "https://spacexsi.com/news/grok-5"
+    }
+   ]
+  },
+  {
+   "when": "Dec 31",
+   "name": "River-1-Base",
+   "maker": "River AI",
+   "note": "Anyone can download it. A raw model for developers to build on, not a ready chatbot.",
+   "sources": [
+    {
+     "name": "River AI",
+     "url": "https://river.ai/river-1-base"
+    }
+   ]
+  },
   {
    "when": "Dec 30",
    "name": "Qwen-Image-3.5",
@@ -943,30 +1017,6 @@
     {
      "name": "Google",
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-    }
-   ]
-  },
-  {
-   "when": "Dec 18",
-   "name": "GPT-Live-1.2",
-   "maker": "OpenAI",
-   "note": "A voice model that listens, speaks and sees at once.",
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/index/introducing-gpt-live-1-2"
-    }
-   ]
-  },
-  {
-   "when": "Dec 18",
-   "name": "Muse Glimmer 1.5",
-   "maker": "Meta",
-   "note": "An open model that runs on one consumer graphics card.",
-   "sources": [
-    {
-     "name": "Meta",
-     "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
     }
    ]
   },

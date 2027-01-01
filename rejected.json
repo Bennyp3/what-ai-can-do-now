@@ -228,5 +228,30 @@
   "date": "2026-12-31",
   "item": "Video background replacement from a phone clip",
   "why": "Seen only through an aggregator, no numbers"
+ },
+ {
+  "date": "2027-01-01",
+  "item": "Torn Delhi Metro QR ticket",
+  "why": "One unverified post from December 26, and QR codes can repair themselves"
+ },
+ {
+  "date": "2027-01-01",
+  "item": "Forecasting programs written by AI, arXiv 2612.50186",
+  "why": "Technical benchmark, paper could not be opened"
+ },
+ {
+  "date": "2027-01-01",
+  "item": "Flashlight and water game",
+  "why": "A coding demo, no public link"
+ },
+ {
+  "date": "2027-01-01",
+  "item": "Astra taught itself chess and beat Stockfish, YouTube",
+  "why": "Video could not be opened. Worth another look"
+ },
+ {
+  "date": "2027-01-01",
+  "item": "Audits of Einstein’s and Feynman’s theses",
+  "why": "One person’s test, no logs"
  }
 ]
